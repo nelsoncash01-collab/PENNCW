@@ -37,13 +37,13 @@ You need 4 electives at the 4000-level. The plan suggests these, but here are mo
 
 ### Finance Focus
 **Recommended**:
-- ECON 4410 - Financial Economics
-- ECON 4540 - International Finance
+- ECON 4250 - Financial Economics
+- ECON 4520 - International Finance
 
 **Additional Options**:
-- ECON 4420 - Financial Crises
-- ECON 4630 - Corporate Finance
-- ECON 4730 - Derivatives and Risk Management
+- ECON 4240 - Money and Banking
+- ECON 4545 - Finance and Growth from a Historical Perspective
+- ECON 4220 - Monetary and Fiscal Policies
 
 ### Quantitative/Math Focus
 **Recommended**:
@@ -57,7 +57,7 @@ You need 4 electives at the 4000-level. The plan suggests these, but here are mo
 
 ### Behavioral/Psychology Focus
 **Recommended**:
-- ECON 4310 - Behavioral Economics (if choosing this option)
+- ECON 4160 - Behavioral Economics (if choosing this option)
 
 **Additional Options**:
 - ECON 4311 - Behavioral Game Theory
@@ -72,7 +72,7 @@ You need 4 electives at the 4000-level. The plan suggests these, but here are mo
 
 ### Labor/Industry Focus
 **Recommended**:
-- ECON 4310 - Labor Economics (if choosing this option)
+- ECON 4430 - Labor Economics (if choosing this option)
 
 **Additional Options**:
 - ECON 4320 - Industrial Organization
@@ -98,7 +98,7 @@ You need 4 electives at the 4000-level. The plan suggests these, but here are mo
 - CIS 4521/5521 - Artificial Intelligence ⭐ (hot field!)
 - CIS 4550/5550 - Internet and Web Systems ⭐ (full-stack, Python!)
 - CIS 4600/5600 - Interactive Computer Graphics
-- CIS 4710/5710 - Compiler Design (theory + systems)
+- CIS 4521/5521 - Compilers and Interpreters (theory + systems)
 - CIS 5050 - Software Engineering
 - CIS 5530 - Networked Systems
 - NETS 2120 - Scalable Systems (distributed systems)
@@ -108,7 +108,7 @@ You need 4 electives at the 4000-level. The plan suggests these, but here are mo
 ### General CIS Elective (need 1)
 
 **Recommended**:
-- NETS 1120 - Programming for the Web
+- CIS 1962 - JavaScript Programming
 - CIS 1050 - Software Foundations
 
 **Additional Options**:
@@ -121,14 +121,14 @@ You need 4 electives at the 4000-level. The plan suggests these, but here are mo
 
 **Recommended**:
 - CIS 3500 - Software Design/Engineering
-- CIS 4710/5710 - Compiler Design OR CIS 5450 - Big Data Analytics
+- CIS 4521/5521 - Compilers and Interpreters OR CIS 5450 - Big Data Analytics
 
 **Additional Options**:
 - **For AI/ML Focus**:
   - CIS 5190 - Applied Machine Learning ⭐
   - CIS 5200 - Machine Learning
   - CIS 5300 - Natural Language Processing
-  - CIS 5470 - Machine Learning (alternate)
+  - CIS 5200 - Machine Learning (alternate)
 
 - **For Systems Focus**:
   - CIS 5050 - Software Engineering
@@ -233,8 +233,8 @@ You need 4 electives at the 4000-level. The plan suggests these, but here are mo
 ### Track 2: Finance & Quantitative Trading Focus
 
 **Add These Courses**:
-- ECON 4410 - Financial Economics
-- ECON 4540 - International Finance
+- ECON 4250 - Financial Economics
+- ECON 4520 - International Finance
 - ECON 4910 - Econometrics
 - FNCE 1010 - Finance (Wharton)
 - STAT 4300 series - Advanced Probability
