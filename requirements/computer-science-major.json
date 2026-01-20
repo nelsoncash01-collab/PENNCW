@@ -1,0 +1,83 @@
+{
+  "major": "Computer Science",
+  "degree": "BA",
+  "school": "College of Arts & Sciences",
+  "total_courses": 12,
+  "admission_requirements": {
+    "gpa": "3.0 or above cumulative GPA",
+    "course_grade": "Grade of B or higher in CIS 1200",
+    "timeline": "Must complete major without extending graduation date"
+  },
+  "requirements": {
+    "core_courses": {
+      "courses_required": 7,
+      "courses": [
+        {
+          "code": "CIS 1100",
+          "title": "Introduction to Computer Programming",
+          "description": "Python programming fundamentals"
+        },
+        {
+          "code": "CIS 1200",
+          "title": "Programming Languages and Techniques I",
+          "description": "Java and data structures",
+          "prerequisites": ["CIS 1100 or programming experience"]
+        },
+        {
+          "code": "CIS 1600",
+          "title": "Mathematical Foundations of Computer Science",
+          "description": "Discrete math, logic, proofs"
+        },
+        {
+          "code": "CIS 1210",
+          "title": "Programming Languages and Techniques II",
+          "description": "Advanced data structures",
+          "prerequisites": ["CIS 1200"]
+        },
+        {
+          "code": "CIS 2400",
+          "title": "Introduction to Computer Systems",
+          "description": "Low-level programming, C",
+          "prerequisites": ["CIS 1200"]
+        },
+        {
+          "code": "CIS 2620",
+          "title": "Automata, Computability, and Complexity",
+          "description": "Theory of computation",
+          "prerequisites": ["CIS 1600", "CIS 1200"]
+        },
+        {
+          "code": "CIS 3200",
+          "title": "Introduction to Algorithms",
+          "description": "Algorithm design and analysis",
+          "prerequisites": ["CIS 1210", "CIS 1600"]
+        }
+      ]
+    },
+    "project_electives": {
+      "courses_required": 2,
+      "options": [
+        "CIS 3500 - Software Design/Engineering",
+        "CIS 4120/5120 - Computer Graphics",
+        "CIS 4410/5410 - Operating Systems",
+        "CIS 4480/5480 - Computer Network",
+        "CIS 4500/5500 - Database Systems",
+        "CIS 4521/5521 - AI",
+        "CIS 4550/5550 - Internet and Web Systems",
+        "CIS 4600/5600 - Interactive Computer Graphics",
+        "CIS 4710/5710 - Compiler Design",
+        "CIS 5050 - Software Engineering",
+        "CIS 5530 - Networked Systems",
+        "NETS 2120 - Scalable Systems"
+      ]
+    },
+    "cis_elective": {
+      "courses_required": 1,
+      "description": "Any CIS or NETS Engineering course"
+    },
+    "upper_level_electives": {
+      "courses_required": 2,
+      "description": "Any upper-level (2000+) CIS or NETS Engineering courses"
+    }
+  }
+}

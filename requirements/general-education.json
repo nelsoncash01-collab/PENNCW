@@ -1,0 +1,134 @@
+{
+  "general_education": {
+    "foundational_approaches": {
+      "description": "Each requirement must be fulfilled using a separate course (no double-counting between foundational approaches)",
+      "requirements": [
+        {
+          "name": "Writing",
+          "courses_required": 1,
+          "description": "Writing-intensive course",
+          "example_courses": [
+            "WRIT 0390 - Writing Seminar",
+            "Various discipline-specific writing courses"
+          ]
+        },
+        {
+          "name": "Quantitative Data Analysis",
+          "courses_required": 1,
+          "description": "Statistical methods and data analysis",
+          "example_courses": [
+            "STAT 1010 - Introductory Business Statistics",
+            "ECON 2300 - Statistics for Economists",
+            "PSYC 1210 - Psychological Statistics"
+          ]
+        },
+        {
+          "name": "Formal Reasoning and Analysis",
+          "courses_required": 1,
+          "description": "Mathematical or logical reasoning",
+          "example_courses": [
+            "MATH 1400 - Calculus I",
+            "CIS 1600 - Mathematical Foundations of CS",
+            "PHIL 2620 - Symbolic Logic"
+          ]
+        },
+        {
+          "name": "Cross-Cultural Analysis",
+          "courses_required": 1,
+          "description": "Study of non-Western cultures",
+          "example_courses": [
+            "HIST 0830 - History of China",
+            "ANTH 1030 - Anthropology of Asia"
+          ]
+        },
+        {
+          "name": "Cultural Diversity in the U.S.",
+          "courses_required": 1,
+          "description": "Study of diversity within the United States",
+          "example_courses": [
+            "AFRC 1001 - Introduction to African American Studies",
+            "SOCI 1010 - Race and Ethnicity"
+          ]
+        },
+        {
+          "name": "Language",
+          "courses_required": "0-4",
+          "description": "Based on placement (0-4 course units depending on background)"
+        }
+      ]
+    },
+    "sector_requirements": {
+      "description": "Seven different courses, one from each sector. One sector is auto-completed by major.",
+      "double_counting": "Courses may double count between a foundational approach and sector, and between major and sector (if not the auto-completed sector)",
+      "sectors": [
+        {
+          "name": "Society",
+          "description": "Structure and norms of contemporary human society, including psychological and cultural dimensions",
+          "example_courses": [
+            "ECON 0100 - Introduction to Microeconomics",
+            "PSYC 0001 - Introduction to Psychology",
+            "SOCI 1000 - Introduction to Sociology"
+          ],
+          "auto_completed_by": ["Economics"]
+        },
+        {
+          "name": "History & Tradition",
+          "description": "Studies of continuity and change in human thought, belief and action",
+          "example_courses": [
+            "HIST 0100 - Western Civilization",
+            "PHIL 1000 - Introduction to Philosophy",
+            "CLST 1211 - Classical Mythology"
+          ]
+        },
+        {
+          "name": "Arts & Letters",
+          "description": "Visual arts, literature, music, and criticism",
+          "example_courses": [
+            "ENGL 0200 - Literature Seminar",
+            "MUSC 1050 - Music in World Cultures",
+            "ARTH 1010 - Introduction to Art History"
+          ]
+        },
+        {
+          "name": "Interdisciplinary Humanities and Social Science",
+          "description": "Interdisciplinary approaches to humanities and social sciences",
+          "example_courses": [
+            "PPE courses - Philosophy, Politics & Economics",
+            "URBS 1780 - Introduction to Urban Studies"
+          ]
+        },
+        {
+          "name": "Living World",
+          "description": "Understanding the diversity of living organisms",
+          "example_courses": [
+            "BIOL 1101 - Introduction to Biology",
+            "ENVS 1010 - Environmental Science"
+          ]
+        },
+        {
+          "name": "Physical World",
+          "description": "Methodology and concepts of physical science",
+          "example_courses": [
+            "PHYS 0150 - Principles of Physics",
+            "CHEM 1011 - General Chemistry"
+          ]
+        },
+        {
+          "name": "Natural Science Across Disciplines",
+          "description": "Interdisciplinary natural science (required for Class of 2025+)",
+          "example_courses": [
+            "PHYS 0060 - Energy, Oil, and Climate Change",
+            "BIOL 1121 - Evolution and Biodiversity"
+          ]
+        }
+      ]
+    }
+  },
+  "double_counting_policies": {
+    "foundational_to_foundational": "NOT ALLOWED - Each foundational approach must use a separate course",
+    "foundational_to_sector": "ALLOWED - A course can count for both",
+    "foundational_to_major": "ALLOWED - A course can count for both",
+    "sector_to_sector": "NOT ALLOWED - Each sector must use a different course",
+    "major_to_major": "May be limited by department policies for double majors"
+  }
+}

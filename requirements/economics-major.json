@@ -1,0 +1,71 @@
+{
+  "major": "Economics",
+  "school": "College of Arts & Sciences",
+  "total_courses": 12,
+  "requirements": {
+    "mathematics": {
+      "courses_required": 2,
+      "options": [
+        {
+          "sequence": "MATH 1070 + MATH 1080",
+          "recommended": true,
+          "description": "Recommended by Economics Department"
+        },
+        {
+          "sequence": "MATH 1400 + MATH 1410",
+          "recommended": false,
+          "description": "Alternative calculus sequence"
+        }
+      ]
+    },
+    "introductory_level": {
+      "courses_required": 2,
+      "courses": [
+        {
+          "code": "ECON 0100",
+          "title": "Introduction to Microeconomics"
+        },
+        {
+          "code": "ECON 0200",
+          "title": "Introductory Economics: Macroeconomics"
+        }
+      ]
+    },
+    "intermediate_level": {
+      "courses_required": 3,
+      "courses": [
+        {
+          "code": "ECON 2100",
+          "title": "Intermediate Microeconomics",
+          "prerequisites": ["ECON 0100", "MATH 1070 or MATH 1400"]
+        },
+        {
+          "code": "ECON 2200",
+          "title": "Intermediate Macroeconomics",
+          "prerequisites": ["ECON 0200", "MATH 1070 or MATH 1400"]
+        },
+        {
+          "code": "ECON 2300",
+          "title": "Statistics for Economists",
+          "prerequisites": ["ECON 0100", "MATH 1080 or MATH 1410"]
+        }
+      ]
+    },
+    "upper_level": {
+      "courses_required": 4,
+      "description": "Four 4000-level economics electives",
+      "suggested_areas": [
+        "Behavioral Economics",
+        "Financial Economics",
+        "International Economics",
+        "Labor Economics",
+        "Public Economics",
+        "Econometrics"
+      ]
+    }
+  },
+  "policies": {
+    "pass_fail": "None of the 12 courses may be taken pass/fail",
+    "admission_requirement": "Must declare major by end of sophomore year"
+  }
+}
